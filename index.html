@@ -1,0 +1,139 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<style>
+  body { font-family: 'Poppins', sans-serif; background-color: #1a1424; color: white; scroll-behavior: smooth; }
+  .btn { background-color: #D4AF37; color: black; padding: 0.5rem 1rem; border-radius: 0.5rem; font-weight: 600; transition: all 0.2s; cursor: pointer; display: inline-block; text-align: center; }
+  .btn:hover { transform: scale(1.05); box-shadow: 0 0 20px #D4AF37; }
+  .video-slide { max-width: 100%; border-radius: 0.5rem; box-shadow: 0 0 20px #000; }
+  .discount-badge { background-color: #ff4d6d; color: white; padding: 0.2rem 0.5rem; font-size: 0.8rem; border-radius: 0.3rem; margin-left: 0.5rem; }
+  .faq-question { font-weight: bold; margin-top: 1rem; }
+  .footer-links a { color: #D4AF37; text-decoration: underline; }
+</style>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kairah Studio — Unlock Your Viral Empire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#1F1B24] text-white font-sans">
+
+  <!-- HERO SECTION -->
+  <section class="text-center py-16 px-4">
+    <h1 class="text-5xl md:text-6xl font-extrabold text-[#D4AF37] mb-4">
+      Finally Revealed: The Secret System That Lets You Make $500+/Day Without Any Tech Skills
+    </h1>
+    <p class="text-lg md:text-xl mb-8 text-gray-300">
+      This Isn’t Just Another Strategy — It’s a Proven Method That Top Affiliates Use to 2‑X Their Commissions. <br>
+      Unlock Financial Freedom With a Turn‑Key, High‑Converting Sales Funnel That Works on Autopilot.
+    </p>
+    <button id="heroCTA"
+      class="bg-[#D4AF37] hover:bg-[#b8962d] text-[#3D2C41] font-bold py-3 px-8 rounded-xl shadow-lg text-xl transition">
+      Get Instant Access Now
+    </button>
+    <p class="mt-4 text-gray-400 font-semibold">LIMITED TIME: Only the First 50 Users Will Get In at This Price</p>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section class="py-16 px-4 max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-bold text-[#D4AF37] mb-6">Tired Of Struggling With Traffic That Doesn’t Convert?</h2>
+    <p class="text-gray-300 text-lg mb-4">
+      Sick Of Wasting Time On Content That Fails? Sick Of Getting No Sales While Others Skyrocket Their Commissions? <br>
+      The Little-Known Strategy That Makes Ordinary People Explode Their Income Is Here.
+    </p>
+    <p class="text-gray-300 text-lg">
+      What Nobody Tells You: Most “gurus” give you strategies that take months to work… But this Breakthrough Funnel Changes Everything Instantly.
+    </p>
+  </section>
+
+  <!-- SOLUTION SECTION -->
+  <section class="py-16 px-4 max-w-5xl mx-auto text-center">
+    <h2 class="text-4xl font-bold text-[#D4AF37] mb-6">Unlock Your Viral Empire With Kairah Studio</h2>
+    <p class="text-gray-300 text-lg mb-4">
+      Proven System. Used by Experts. One Simple Hack That Lets You Generate High-Quality, High-Converting Videos Instantly. <br>
+      Turn Your Ideas Into Viral Content For YouTube, TikTok, Facebook, Pinterest, ClickBank & More.
+    </p>
+    <p class="text-gray-300 text-lg mb-8">
+      No Experience Needed. Risk-Free. Money Back. Join Now And See Why Top Affiliates Are Rushing To Use This Secret Trick.
+    </p>
+    <button id="solutionCTA"
+      class="bg-[#D4AF37] hover:bg-[#b8962d] text-[#3D2C41] font-bold py-3 px-8 rounded-xl shadow-lg text-xl transition">
+      Claim Your Affiliate Link Now
+    </button>
+  </section>
+
+  <!-- PLANS SECTION (Entry, Pro, Diamond, Lifetime) -->
+  <section class="py-16 px-4">
+    <h2 class="text-4xl font-bold text-[#D4AF37] text-center mb-12">Pick Your Plan — Start Generating Sales Today</h2>
+
+    <div class="flex flex-wrap justify-center gap-6">
+      <!-- ENTRY PLAN -->
+      <div class="max-w-sm bg-[#3D2C41] p-6 rounded-2xl shadow-xl text-white flex-1">
+        <h3 class="text-2xl font-bold mb-2 text-[#D4AF37]">Entry Plan</h3>
+        <p class="text-lg mb-4 font-semibold">$19 / month</p>
+        <ul class="text-sm text-gray-300 list-disc list-inside mb-4">
+          <li>Generate up to 12 high-quality videos per month</li>
+          <li>Access Starter Prompt Library for viral content</li>
+          <li>Public & private video creation</li>
+          <li>Commercial usage rights included</li>
+          <li>Unlimited AI Chat Assistant support</li>
+          <li>Cloud storage for 7 days</li>
+          <li>Auto-renews monthly</li>
+        </ul>
+        <button id="openEntryPayModal"
+          class="bg-[#D4AF37] hover:bg-[#b8962d] text-[#3D2C41] font-bold py-2 px-6 rounded-xl shadow-md transition">
+          Pay Now
+        </button>
+      </div>
+
+      <!-- PRO PLAN -->
+      <div class="max-w-sm bg-[#3D2C41] p-6 rounded-2xl shadow-xl text-white flex-1">
+        <h3 class="text-2xl font-bold mb-2 text-[#D4AF37]">Pro Plan</h3>
+        <p class="text-lg mb-4 font-semibold">$49 / month</p>
+        <ul class="text-sm text-gray-300 list-disc list-inside mb-4">
+          <li>Generate up to 60 high-quality videos per month</li>
+          <li>Full access to Viral Prompt Library</li>
+          <li>Priority AI model access: Hyper-realistic, Cinematic, Fantasy</li>
+          <li>Enhanced rendering speed with fast queue</li>
+          <li>Smart audio-sync & trending sound integration</li>
+          <li>Public & private video creation</li>
+          <li>Commercial usage rights</li>
+          <li>Unlimited AI Chat Assistant</li>
+          <li>Cloud storage for 14 days</li>
+        </ul>
+        <button id="openProPayModal"
+          class="bg-[#D4AF37] hover:bg-[#b8962d] text-[#3D2C41] font-bold py-2 px-6 rounded-xl shadow-md transition">
+          Pay Now
+        </button>
+      </div>
+
+      <!-- Diamond & Lifetime will follow same structure -->
+    </div>
+  </section>
+
+  <!-- PAYMENT MODALS will be included here (Entry, Pro, Diamond, Lifetime) -->
+  
+  <script>
+    // Modal logic (open/close)
+    const modals = [
+      { openBtn: "openEntryPayModal", modal: "entryPaymentModal", closeBtn: "closeEntryPayModal" },
+      { openBtn: "openProPayModal", modal: "proPaymentModal", closeBtn: "closeProPayModal" }
+      // Add Diamond & Lifetime similarly
+    ];
+    modals.forEach(item => {
+      const modalEl = document.getElementById(item.modal);
+      document.getElementById(item.openBtn).addEventListener("click", () => modalEl.classList.remove("hidden"));
+      document.getElementById(item.closeBtn).addEventListener("click", () => modalEl.classList.add("hidden"));
+      modalEl.addEventListener("click", e => { if (e.target === modalEl) modalEl.classList.add("hidden"); });
+    });
+  </script>
+
+</body>
+</html>
